@@ -32,8 +32,8 @@ Configuration
 
 Webgrind can be configured by editing the `config.php` file in the `webgrind` directory, but should work with default settings provided Xdebug is installed and configured correctly.
 
-- `{{{$storageDir}}}` : path to a writeable directory where webgrind will store processed cachegrind files.
-- `{{{$profilerDir}}}` : If Xdebug is not installed, this variable defines a directory searched for cachegrind files. If Xdebug is installed, webgrind will look for cachegrind files defined by the `xdebug.profiler_output_dir` setting. The default is `/tmp`.
+- `$storageDir` : path to a writeable directory where webgrind will store processed cachegrind files.
+- `$profilerDir` : If Xdebug is not installed, this variable defines a directory searched for cachegrind files. If Xdebug is installed, webgrind will look for cachegrind files defined by the `xdebug.profiler_output_dir` setting. The default is `/tmp`.
 
 Further configuration options are described in the `config.php` file itself.
 
