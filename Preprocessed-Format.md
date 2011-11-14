@@ -5,6 +5,45 @@ Preprocessed file format
 ------------------------
 Specification of the structure of the preprocessed files in EBNF(almost).
 
+Version 7
+=========
+Adding line numbers to function definitions
+
+Notes
+------
+
+ * Address numbers refer to byte-offsets into the file.
+ * Count numbers typically indicate the number of the following elements that can be read.
+ * Function numbers refer to a function numbered in the order they occur in the function_addresses list. Numbering starts from 0.
+
+Format
+------
+
+    file_contents: version_number header_address function_count function_addresses functions headers
+    version_number: number
+    header_address: number
+    function_count: number
+    function_addresses: {number}
+    functions: {line summed_self_cost summed_inclusive_cost invocation_count called_from_count sub_call_count called_from_information sub_call_information file_name function_name}
+    summed_self_cost: number
+    summed_inclusive_cost: number
+    summed_call_cost: number
+    invocation_count: number
+    called_from_count: number
+    sub_call_count: number
+    called_from_information: call_information
+    sub_call_information: call_information
+    call_information: {function_number line call_count summed_call_cost}
+    function_number: number
+    line: number
+    call_count: number
+    summed_call_cost: number
+    file_name: string_newline
+    function_name: string_newline
+    headers: {string_newline}
+    string_newline: any string terminated by a newline character
+    number: unsigned long (always 32 bit, little endian byte order)
+
 Version 6
 =========
 Very much like version 5 except it includes information about which functions is called from each function.
