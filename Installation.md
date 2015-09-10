@@ -39,3 +39,15 @@ Further configuration options are described in the `config.php` file itself.
 
   [1]: http://www.xdebug.org/docs/install
   [2]: http://www.xdebug.org/docs/all_settings
+
+Configure Call Graph
+--------------------
+
+for Ubuntu,
+```
+# you need to instlal graphviz
+sudo apt-get install graphviz 
+
+# update the dot executable in config.php
+static $dotExecutable = '/usr/bin/dot';
+```
