@@ -37,8 +37,8 @@ Webgrind can be configured by editing the `config.php` file in the `webgrind` di
 
 Further configuration options are described in the `config.php` file itself.
 
-  [1]: http://www.xdebug.org/docs/install
-  [2]: http://www.xdebug.org/docs/all_settings
+  [1]: https://xdebug.org/docs/install
+  [2]: https://xdebug.org/docs/all_settings
 
 Configure Call Graph
 --------------------
