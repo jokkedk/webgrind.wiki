@@ -45,9 +45,9 @@ Configure Call Graph
 
 for Ubuntu,
 ```
-# you need to instlal graphviz
+# you need to install graphviz
 sudo apt-get install graphviz 
 
-# update the dot executable in config.php
+# In older versions of Ubuntu, update the dot executable in config.php
 static $dotExecutable = '/usr/bin/dot';
 ```
