@@ -23,7 +23,7 @@ Installation
   - Unzip package to favourite path accessible by webserver.
   - Load webgrind in browser and start profiling
 
-See the [Installation page on Google Code](http://code.google.com/p/webgrind/wiki/Installation) for more
+See the [Installation page](./Installation) for more
 
 Credits
 -------
