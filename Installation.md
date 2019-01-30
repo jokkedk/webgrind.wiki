@@ -43,11 +43,18 @@ Further configuration options are described in the `config.php` file itself.
 Configure Call Graph
 --------------------
 
-for Ubuntu,
-```
-# you need to install graphviz
-sudo apt-get install graphviz 
+The call graph makes use of [jrfonseca/gprof2dot](https://github.com/jrfonseca/gprof2dot), which requires both graphviz and python (2.7+ or 3.3+). The `gprof2dot` project provides [installation instructions](https://github.com/jrfonseca/gprof2dot#requirements).
 
-# In older versions of Ubuntu, update the dot executable in config.php
-static $dotExecutable = '/usr/bin/dot';
+Depending on your platform and installed versions, you may also have to update `config.php` with the installed locations for `dot` and `python`. (eg, python 3 may be installed as `python3` or `dot` may be in a different location in older Ubuntu versions.)
+
+```
+    /**
+     * Path to python executable
+     */
+    static $pythonExecutable = '/usr/bin/python';
+
+    /**
+     * Path to graphviz dot executable
+     */
+    static $dotExecutable = '/usr/bin/dot';
 ```
